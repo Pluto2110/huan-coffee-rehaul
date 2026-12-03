@@ -1,0 +1,119 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3ede3;
+  color: #292622;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #242321 !important;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+  color: #eee5d8;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #c69a52;
+}
+
+
+.hero-section {
+  min-height: 430px;
+  background-color: #242321;
+  color: #f3ede3;
+}
+
+
+.section-title {
+  color: #292622;
+  font-weight: bold;
+}
+
+.section-subtitle {
+  color: #766d63;
+}
+
+
+.card {
+  background-color: #fffaf2;
+  color: #292622;
+  border: 1px solid #e6ded2;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+.btn-warning {
+  background-color: #c69a52;
+  border-color: #c69a52;
+  color: #242321;
+}
+
+.btn-warning:hover {
+  background-color: #ad8140;
+  border-color: #ad8140;
+  color: #fff;
+}
+
+.btn-outline-warning {
+  color: #8b642e;
+  border-color: #c69a52;
+}
+
+.btn-outline-warning:hover {
+  background-color: #c69a52;
+  color: #242321;
+}
+
+
+footer {
+  background-color: #242321 !important;
+  color: #eee5d8;
+}
+
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.rating .star {
+  position: relative;
+  display: inline-block;
+  color: #c69a52;
+}
+
+.rating .half-star {
+  background: linear-gradient(
+    to right,
+    #c69a52 50%,
+    #777 50%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.rating .review-text {
+  color: #766d63;
+  margin-left: 8px;
+}
